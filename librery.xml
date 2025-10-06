@@ -1,0 +1,155 @@
+<!DOCTYPE libreries SYSTEM "librery.dtd">
+<libreries xmlns:emp="oba://tuoba.com/libreryemp"
+           xmlns:cli="oba://tuoba.com/libreycli"
+           xmlns:libr="oba://tuoba.com/librerylibr"
+           xmlns:prod="oba://tuoba.com/libreryprod">
+    <librery>
+        <libr:name>Libreria los Patos</libr:name>
+        <ID>564231</ID>
+        <employes>
+            <employe>
+                <emp:name>Cristiano Ronaldo</emp:name>
+                <emp:address>Calle Paseo Gonzalez Diaz N15, Teror, Las Palmas</emp:address>
+                <emp:numberphone>34635879842</emp:numberphone>
+                <salary>2300€</salary>
+            </employe>
+            <employe>
+                <emp:name>Lionel Andres Messi</emp:name>
+                <emp:address>Calle Los Martinez de Escobar N3, Las Palmas de Gran Canaria, Las Palmas</emp:address>
+                <emp:numberphone>34623583465</emp:numberphone>
+                <salary>3100€</salary>
+            </employe>
+        </employes>
+        <clients>
+            <client>
+                <cli:name>Javi Muñoz</cli:name>
+                <cli:address>Calle Franchy Roca N5, Las Palmas de Gran Canaria, Las Palmas</cli:address>
+                <cli:numberphone>34698745632</cli:numberphone>
+                <analysis>Romance, Terror</analysis>
+            </client>
+            <client>
+                <cli:name>Alex Muñoz</cli:name>
+                <cli:address>Calle Doctor Jacinto Mejias, Las Palmas de Gran Canaria, Las Palmas</cli:address>
+                <cli:numberphone>34685251447</cli:numberphone>
+                <analysis>Ciencia Ficcion, Terror</analysis>
+            </client>
+        </clients>
+        <products>
+            <product>
+                <prod:name>21 Lecciones para el Siglo XXI</prod:name>
+                <price>25€</price>
+                <category>Ciencia Ficcion</category>
+            </product>
+            <product>
+                <prod:name>El principito</prod:name>
+                <price>20€</price>
+                <category>Terror</category>
+            </product>
+            <product>
+                <prod:name>El reino de los ciegos</prod:name>
+                <price>45€</price>
+                <category>Comedia</category>
+            </product>
+        </products>
+    </librery>
+
+    <librery>
+        <libr:name>Librería Atlántico</libr:name>
+        <ID>874532</ID>
+        <employes>
+            <employe>
+                <emp:name>Ana Rodríguez Pérez</emp:name>
+                <emp:address>Calle Triana 45, Las Palmas de Gran Canaria</emp:address>
+                <emp:numberphone>34652147896</emp:numberphone>
+                <salary>1850€</salary>
+            </employe>
+            <employe>
+                <emp:name>Carlos Santana Díaz</emp:name>
+                <emp:address>Avenida Mesa y López 102, Las Palmas de Gran Canaria</emp:address>
+                <emp:numberphone>34698741235</emp:numberphone>
+                <salary>2100€</salary>
+            </employe>
+        </employes>
+        <clients>
+            <client>
+                <cli:name>María Suárez</cli:name>
+                <cli:address>Calle León y Castillo 230, Las Palmas de Gran Canaria</cli:address>
+                <cli:numberphone>34687452365</cli:numberphone>
+                <analysis>Novela histórica, Autoayuda</analysis>
+            </client>
+            <client>
+                <cli:name>José Manuel Hernández</cli:name>
+                <cli:address>Calle Viera y Clavijo 12, Las Palmas de Gran Canaria</cli:address>
+                <cli:numberphone>34632587412</cli:numberphone>
+                <analysis>Fantasía, Ciencia Ficción</analysis>
+            </client>
+        </clients>
+        <products>
+            <product>
+                <prod:name>La sombra del viento</prod:name>
+                <price>22€</price>
+                <category>Novela histórica</category>
+            </product>
+            <product>
+                <prod:name>Los pilares de la Tierra</prod:name>
+                <price>30€</price>
+                <category>Novela histórica</category>
+            </product>
+            <product>
+                <prod:name>Dune</prod:name>
+                <price>28€</price>
+                <category>Ciencia Ficción</category>
+            </product>
+        </products>
+    </librery>
+
+    <librery>
+        <libr:name>Librería El Faro</libr:name>
+        <ID>992384</ID>
+        <employes>
+            <employe>
+                <emp:name>Lucía Martín González</emp:name>
+                <emp:address>Paseo de Chil 87, Las Palmas de Gran Canaria</emp:address>
+                <emp:numberphone>34698521436</emp:numberphone>
+                <salary>1950€</salary>
+            </employe>
+            <employe>
+                <emp:name>David Ortega Ramos</emp:name>
+                <emp:address>Calle Fernando Guanarteme 150, Las Palmas de Gran Canaria</emp:address>
+                <emp:numberphone>34632147852</emp:numberphone>
+                <salary>2200€</salary>
+            </employe>
+        </employes>
+        <clients>
+            <client>
+                <cli:name>Sofía Cabrera</cli:name>
+                <cli:address>Calle Luis Doreste Silva 11, Las Palmas de Gran Canaria</cli:address>
+                <cli:numberphone>34632145987</cli:numberphone>
+                <analysis>Infantil, Fantasía</analysis>
+            </client>
+            <client>
+                <cli:name>Pedro Morales</cli:name>
+                <cli:address>Calle Tomás Morales 205, Las Palmas de Gran Canaria</cli:address>
+                <cli:numberphone>34698563241</cli:numberphone>
+                <analysis>Policíaca, Thriller</analysis>
+            </client>
+        </clients>
+        <products>
+            <product>
+                <prod:name>Harry Potter y la piedra filosofal</prod:name>
+                <price>18€</price>
+                <category>Fantasía</category>
+            </product>
+            <product>
+                <prod:name>El guardián invisible</prod:name>
+                <price>19€</price>
+                <category>Policíaca</category>
+            </product>
+            <product>
+                <prod:name>El monstruo de colores</prod:name>
+                <price>15€</price>
+                <category>Infantil</category>
+            </product>
+        </products>
+    </librery>
+</libreries>

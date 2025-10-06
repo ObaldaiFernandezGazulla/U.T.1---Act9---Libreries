@@ -1,0 +1,32 @@
+<!ELEMENT libreries (librery+)>
+
+<!ATTLIST libreries
+    xmlns:emp  CDATA #REQUIRED
+    xmlns:cli  CDATA #REQUIRED
+    xmlns:libr CDATA #REQUIRED
+    xmlns:prod CDATA #REQUIRED
+>
+
+<!ELEMENT librery (libr:name, ID, employes, clients, products)>
+<!ELEMENT libr:name (#PCDATA)>
+<!ELEMENT ID (#PCDATA)>
+
+<!ELEMENT employes (employe+)>
+<!ELEMENT employe (emp:name, emp:address, emp:numberphone, salary)>
+<!ELEMENT emp:name (#PCDATA)>
+<!ELEMENT emp:address (#PCDATA)>
+<!ELEMENT emp:numberphone (#PCDATA)>
+<!ELEMENT salary (#PCDATA)>
+
+<!ELEMENT clients (client+)>
+<!ELEMENT client (cli:name, cli:address, cli:numberphone, analysis)>
+<!ELEMENT cli:name (#PCDATA)>
+<!ELEMENT cli:address (#PCDATA)>
+<!ELEMENT cli:numberphone (#PCDATA)>
+<!ELEMENT analysis (#PCDATA)>
+
+<!ELEMENT products (product+)>
+<!ELEMENT product (prod:name, price, category)>
+<!ELEMENT prod:name (#PCDATA)>
+<!ELEMENT price (#PCDATA)>
+<!ELEMENT category (#PCDATA)>
